@@ -1,0 +1,126 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #1d1d1f;
+  background: #f5f5f4;
+}
+body {
+  margin: 0;
+}
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px;
+  display: grid;
+  gap: 16px;
+}
+h1 {
+  font-size: 1.2rem;
+  margin: 0;
+}
+section {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+}
+.row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+input[type="text"],
+input:not([type]),
+input[type="number"] {
+  padding: 6px 8px;
+  font-size: 1rem;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+}
+input[type="number"] {
+  width: 90px;
+}
+button {
+  padding: 8px 14px;
+  font-size: 1rem;
+  border: 1px solid #999;
+  border-radius: 6px;
+  background: #fafafa;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.muted {
+  color: #777;
+  font-size: 0.9rem;
+}
+.conn {
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+.conn-connected { background: #d8f5dc; color: #135c1f; }
+.conn-connecting, .conn-reconnecting { background: #fff1c2; color: #6b5100; }
+.conn-disconnected { background: #eee; color: #555; }
+
+.status pre {
+  font-size: 1rem;
+  margin: 8px 0 0;
+}
+.state {
+  font-weight: 700;
+  font-size: 1.3rem;
+  margin-right: 12px;
+}
+.state-idle { color: #135c1f; }
+.state-run, .state-jog, .state-home { color: #0b57d0; }
+.state-hold, .state-door { color: #a15c00; }
+.state-alarm { color: #c00; }
+
+.controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.stop {
+  background: #d00;
+  color: #fff;
+  border-color: #900;
+  font-weight: 700;
+  min-width: 120px;
+}
+.jog {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+.pad {
+  display: grid;
+  grid-template-columns: repeat(4, 64px);
+  grid-auto-rows: 56px;
+  gap: 6px;
+}
+.pad button {
+  font-weight: 600;
+}
+.jog-settings {
+  display: grid;
+  gap: 8px;
+  align-content: start;
+}
+.log {
+  margin-top: 8px;
+  height: 260px;
+  overflow: auto;
+  font-family: ui-monospace, monospace;
+  font-size: 0.85rem;
+  background: #111;
+  color: #ddd;
+  padding: 8px;
+  border-radius: 6px;
+}
+.log-tx { color: #8ab4f8; }
+.log-err { color: #ff8a80; }
+.log-info { color: #9e9e9e; }
